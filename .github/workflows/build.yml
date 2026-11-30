@@ -32,6 +32,9 @@ jobs:
       - name: Build static addon
         run: python3 build.py --out dist --base-url "${{ steps.pages.outputs.base_url }}"
 
+      - name: Build Nostalgix VOD addon
+        run: python3 build_nostalgix.py --out dist/nostalgix
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
