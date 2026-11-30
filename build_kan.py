@@ -13,7 +13,7 @@ Rules (kept on every build, including scheduled rebuilds):
 - Streams are public HLS links to Kan's own CDN; nothing is downloaded or
   re-hosted. Kan geo-restricts kan-11 playback to Israel.
 """
-import argparse, json, re
+import argparse, collections, html, json, re
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -57,7 +57,7 @@ def series_title(t):
 def build_channel(out, episodes, prefix, sid_fn, catalog_id):
     series = {}
     for ep in episodes:
-        title = (ep.get("title") or "").strip()
+        title = html.unescape((ep.get("title") or "").strip())
         url = norm_url(ep.get("u"))
         if not title or not url:
             continue
@@ -87,7 +87,8 @@ def build_channel(out, episodes, prefix, sid_fn, catalog_id):
             n_streams += 1
         if not videos:
             continue
-        stitle = series_title(eps[0]["title"])
+        prefixes = collections.Counter(series_title(e["title"]) for e in eps if series_title(e["title"]))
+        stitle = prefixes.most_common(1)[0][0] if prefixes else series_title(eps[0]["title"])
         poster = next((e.get("poster") for e in eps if e.get("poster")), "")
         meta = {"id": sid, "type": "series", "name": stitle or sid,
                 "poster": poster, "posterShape": "landscape",
