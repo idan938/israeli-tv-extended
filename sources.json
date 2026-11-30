@@ -20,11 +20,6 @@
       "id": "iptv-org-heb",
       "label": "iptv-org Hebrew",
       "url": "https://iptv-org.github.io/iptv/languages/heb.m3u"
-    },
-    {
-      "id": "il90-cell",
-      "label": "Cellcom VOD",
-      "url": "https://raw.githubusercontent.com/il90il90/m3u-tv/main/cell.m3u"
     }
   ]
 }
