@@ -30,10 +30,10 @@ CATALOG_ID = "iltv"
 BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
 
 MANIFEST = {
-    "id": "community.iptv.israel",
-    "version": "1.1.0",
-    "name": "Israeli TV",
-    "description": "Live Israeli TV channels from several public playlists, with multiple sources per channel. Updated automatically.",
+    "id": "community.iptv.israel.extended",
+    "version": "1.0.0",
+    "name": "Israeli TV Extended",
+    "description": "Extended live Israeli TV: channels, movies, kids and more from several public playlists, with multiple sources per channel. Updated automatically.",
     "resources": ["catalog", "meta", "stream"],
     "types": ["tv"],
     "idPrefixes": [ID_PREFIX],
@@ -127,9 +127,15 @@ def resolve(entry, config):
     return canon, variant
 
 
+JUNK_TITLE_RE = re.compile(r"^(playout\d*|\d+|src\d*)$", re.IGNORECASE)
+
 def clean_name(title):
     name = TAG_RE.sub("", QUALITY_RE.sub("", title)).strip()
-    return re.sub(r"\s*\(Israel\)", "", name)
+    name = re.sub(r"\s*\(Israel\)", "", name)
+    # Slug-like titles from some playlists (srt_israeli_movies) read better as words.
+    if "_" in name and " " not in name:
+        name = name.replace("_", " ").title()
+    return name
 
 
 def build_channels(sources, config, db_names, db_logos, base_url):
@@ -144,6 +150,8 @@ def build_channels(sources, config, db_names, db_logos, base_url):
             canon, variant = resolve(e, config)
             cid = ID_PREFIX + slugify(canon)
             attrs, title = e["attrs"], e["title"]
+            if JUNK_TITLE_RE.match(TAG_RE.sub("", QUALITY_RE.sub("", title)).strip()):
+                continue
             custom = config["channels"].get(canon, {})
 
             ch = channels.get(cid)
@@ -273,11 +281,11 @@ def write_index(out, base_url, count, genres):
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Israeli TV · Stremio addon</title>
+<title>Israeli TV Extended · Stremio addon</title>
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="logo.png">
-<meta property="og:title" content="Israeli TV for Stremio">
-<meta property="og:description" content="{count} live Israeli TV channels in Stremio. Free, no account needed.">
+<meta property="og:title" content="Israeli TV Extended for Stremio">
+<meta property="og:description" content="{count} live Israeli channels in Stremio. Free, no account needed.">
 <meta property="og:image" content="logo.png">
 <style>
 :root{{--bg:#f5f7fb;--card:#fff;--fg:#141824;--muted:#5b6475;--accent:#2457d6;--code:#eef1f7;--border:#dfe4ee}}
@@ -303,7 +311,7 @@ ol{{margin:0;padding-left:20px}} li{{margin:4px 0}}
 .muted{{color:var(--muted);font-size:.9rem}}
 a{{color:var(--accent)}}
 </style></head><body><main>
-<header><img src="logo.png" alt=""><div><h1>Israeli TV for Stremio</h1>
+<header><img src="logo.png" alt=""><div><h1>Israeli TV Extended</h1>
 <p>{count} live channels · updated every 6 hours · free</p></div></header>
 
 <section class="card"><h2>Install</h2>
@@ -315,7 +323,7 @@ a{{color:var(--accent)}}
 
 <section class="card"><h2>How to watch</h2><ol>
 <li>Install the addon using one of the options above.</li>
-<li>In Stremio go to <b>Discover → TV → Israeli TV</b>.</li>
+<li>In Stremio go to <b>Discover → TV → Israeli TV Extended</b>.</li>
 <li>Pick a genre (optional), choose a channel, then pick a source (Source 1 is usually the best).</li>
 </ol></section>
 
@@ -325,9 +333,9 @@ a{{color:var(--accent)}}
 <li>The Stremio <b>desktop, Android or TV</b> app is recommended. Some streams don't play on web.stremio.com.</li>
 <li>Many channels are geo-restricted and only play from Israel.</li>
 <li>Each channel can have several sources. If one doesn't play, go back and pick the next one.</li>
-<li>Streams come from public playlists (<a href="https://github.com/iptv-org/iptv">iptv-org</a>, <a href="https://github.com/il90il90/m3u-tv">il90il90/m3u-tv</a>, <a href="https://github.com/Free-TV/IPTV">Free-TV</a>); some may be offline at times.</li>
+<li>Streams come from public playlists (<a href="https://github.com/iptv-org/iptv">iptv-org</a>, <a href="https://github.com/il90il90/m3u-tv">il90il90/m3u-tv</a>, <a href="https://github.com/Free-TV/IPTV">Free-TV</a>); some may be offline at times or restricted to Israeli networks.</li>
 </ul></section>
-<p class="muted">Source code: <a href="https://github.com/Mudales/stremio-tv-il">github.com/Mudales/stremio-tv-il</a></p>
+<p class="muted">Source code: <a href="https://github.com/idan938/israeli-tv-extended">github.com/idan938/israeli-tv-extended</a> · based on <a href="https://github.com/Mudales/stremio-tv-il">Mudales/stremio-tv-il</a></p>
 </main></body></html>
 """
     (out / "index.html").write_text(page, encoding="utf-8")
@@ -371,7 +379,7 @@ def main():
     manifest["catalogs"] = [{
         "type": "tv",
         "id": CATALOG_ID,
-        "name": "Israeli TV",
+        "name": "Israeli TV Extended",
         "extra": [{"name": "genre", "options": genres, "isRequired": False}],
     }]
     write_json(out / "manifest.json", manifest)
