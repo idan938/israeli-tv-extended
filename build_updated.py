@@ -19,7 +19,7 @@ ADDON_NAME = "ערוצים מעודכנים עידן"
 
 MANIFEST = {
     "id": "community.idan.updated.channels",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "name": ADDON_NAME,
     "description": "רשימת הערוצים המעודכנת של עידן, ממקור IsraelTV+ (ערוצים חינמיים ממקורות פתוחים בלבד). חלק מהערוצים מוגבלים לישראל.",
     "resources": ["catalog", "meta", "stream"],
@@ -57,8 +57,23 @@ def parse_m3u(text):
             entry = None
 
 
+ISRAELI_GROUPS = {"ערוצי ישראל", "סדרות לצפייה ישירה", "מסורת וקהילה", "ילדים ונוער (בעברית)"}
+ISRAELI_TITLES = {"ערוץ הריאליטי הישראלי HD", "ערוץ ספורט 5 4K UHD", "ספורט 5 – שידור חי", "רדיוס 100FM – אולפן וידאו HD"}
+
+
+def entry_section(e):
+    """0 = Israeli TV, 1 = radio, 2 = world (user-requested catalog order)."""
+    g = e["attrs"].get("group-title", "")
+    u = e["url"]
+    if ("רדיו" in g) or ("radios-audio" in u) or ("cast.breslevforyou.co.il" in u) or re.search(r":\d+/stream$", u):
+        return 1
+    if g in ISRAELI_GROUPS or e["title"] in ISRAELI_TITLES:
+        return 0
+    return 2
+
+
 def slugify(text):
-    return re.sub(r"[^a-z0-9]+", "", text.lower()) or "channel"
+    return re.sub(r"[^a-z0-9\u0590-\u05ff]+", "", text.lower()) or "channel"
 
 
 def clean_name(title):
@@ -73,7 +88,9 @@ def write_json(path, data):
 def build(entries):
     channels = {}
     seen_urls = set()
-    for e in entries:
+    for idx, e in enumerate(entries):
+        e["idx"] = idx
+        e["section"] = entry_section(e)
         url = e["url"]
         if url in seen_urls:
             continue
@@ -91,7 +108,9 @@ def build(entries):
                 "id": cid,
                 "name": attrs.get("tvg-name") or clean_name(e["title"]),
                 "logo": attrs.get("tvg-logo") or "",
-                "genres": genres,
+                "genres": (["רדיו"] + genres) if e["section"] == 1 else genres,
+                "section": e["section"],
+                "order": idx,
                 "streams": [],
             }
         q = QUALITY_RE.search(e["title"])
@@ -101,7 +120,7 @@ def build(entries):
             "quality": q.group(1) if q else None,
             "headers": e["headers"],
         })
-    return sorted(channels.values(), key=lambda c: c["name"])
+    return sorted(channels.values(), key=lambda c: (c["section"], c["order"]))
 
 
 def stremio_stream(s, idx):
