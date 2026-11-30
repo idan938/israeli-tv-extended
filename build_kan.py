@@ -20,15 +20,16 @@ ROOT = Path(__file__).parent
 REDGE = "r.il.cdn-redge.media"
 MANIFEST = {
     "id": "community.nisuy.kan.he",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "name": "ניסוי",
     "description": "סדרות ותוכניות מה-VOD החינמי והרשמי של כאן (תאגיד השידור הציבורי): כאן 11 וכאן חינוכית. ניגון מוגבל לישראל.",
     "resources": ["catalog", "meta", "stream"],
     "types": ["series"],
-    "idPrefixes": ["kan_", "kk_"],
+    "idPrefixes": ["kan_", "kk_", "itp_"],
     "catalogs": [
         {"type": "series", "id": "kan11", "name": "כאן 11"},
         {"type": "series", "id": "kankids", "name": "כאן חינוכית"},
+        {"type": "series", "id": "itpvod", "name": "אוסף IsraelTV+ (כאן)"},
     ],
     "behaviorHints": {"configurable": False},
 }
@@ -112,13 +113,14 @@ def main():
     summary = []
     for datafile, prefix, catalog in (
             ("kan11.json", "kan_", "kan11"),
-            ("kankids.json", "kk_", "kankids")):
+            ("kankids.json", "kk_", "kankids"),
+            ("itpvod.json", "itp_", "itpvod")):
         path = ROOT / "data" / datafile
         if not path.exists():
             summary.append(f"{catalog}: data file missing, skipped")
             continue
         episodes = json.loads(path.read_text(encoding="utf-8"))["episodes"]
-        sid_fn = (lambda ep, p=prefix: f"{p}{ep['p']}") if prefix == "kan_" else (lambda ep, p=prefix: f"{p}{ep['slug']}")
+        sid_fn = (lambda ep, p=prefix: f"{p}{ep['p']}") if prefix in ("kan_", "itp_") else (lambda ep, p=prefix: f"{p}{ep['slug']}")
         metas, n_streams = build_channel(out, episodes, prefix, sid_fn, catalog)
         ep_count = 0
         for m in metas:
