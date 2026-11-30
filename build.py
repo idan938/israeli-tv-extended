@@ -413,6 +413,11 @@ def main():
     if no_logo:
         print(f"channels without a logo: {', '.join(no_logo)}")
 
+    # Also build the named addon "ערוצים מעודכנים עידן" from the same
+    # filtered IsraelTV+ source, so no extra workflow step is needed.
+    import build_updated
+    build_updated.build_into(out / "updated")
+
 
 if __name__ == "__main__":
     main()

@@ -137,11 +137,6 @@ https://jmp2.uk/stvp-USBC3600013PC
 https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ קבלה לעם שידור חי HD" tvg-chno="374" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="ערוצי ישראל",ערוץ קבלה לעם שידור חי HD
 https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sky Sports F1 HD (פורמולה 1 שידור חי)" tvg-chno="375" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/formula1.png" group-title="ספורט" http-referrer="https://stmify.com/",Sky Sports F1 HD (פורמולה 1 שידור חי)
-#EXTVLCOPT:http-referrer=https://stmify.com/
-https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="מוטורוויז'ן Motorvision HD" tvg-chno="376" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/motorvision_hd.png" group-title="ספורט",מוטורוויז'ן Motorvision HD
-https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ מרוצים RACER International HD" tvg-chno="378" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/racer_international_hd.png" group-title="ספורט",ערוץ מרוצים RACER International HD
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="ערוץ PowerNation TV מנועים ומוטורספורט" tvg-chno="379" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/powernation.png" group-title="ספורט",ערוץ PowerNation TV מנועים ומוטורספורט
