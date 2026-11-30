@@ -35,6 +35,9 @@ jobs:
       - name: Build Nostalgix VOD addon
         run: python3 build_nostalgix.py --out dist/nostalgix
 
+      - name: Build Kan VOD addon (nisuy)
+        run: python3 build_kan.py --out dist/kan
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
