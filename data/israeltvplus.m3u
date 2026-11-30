@@ -1,0 +1,374 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="וואלה!+ חדשות – שידור חי HD" tvg-chno="1" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/walla_news_il.png" group-title="ערוצי ישראל",וואלה!+ חדשות – שידור חי HD
+https://live.wcdn.co.il/news/prog_index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ynet Live" tvg-chno="2" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ynet_live.png" group-title="ערוצי ישראל",ynet Live
+https://ynet-live-01.ynet-pic1.yit.co.il/ynet/live.m3u8
+#EXTINF:-1 tvg-id="WallaYes.il" tvg-name="וואלה!+ yes תרבות ובידור HD" tvg-chno="3" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/walla_yes_il.png" group-title="ערוצי ישראל",וואלה!+ yes תרבות ובידור HD
+https://live.wcdn.co.il/yes/prog_index.m3u8
+#EXTINF:-1 tvg-id="Reshet13Comedy.il" tvg-name="רשת 13 קומדיה ובידור HD" tvg-chno="6" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13_comedy_il.png" group-title="ערוצי ישראל",רשת 13 קומדיה ובידור HD
+https://d15ds134q59udk.cloudfront.net/media/3b45de9e-c944-4fdc-a344-7c3042b5b104/mainManifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ כלכלה 10 HD" tvg-chno="10" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/calcala10.png" group-title="ערוצי ישראל",ערוץ כלכלה 10 HD
+https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Kan11.il" tvg-name="כאן 11 FHD" tvg-chno="11" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan11.png" group-title="ערוצי ישראל",כאן 11 FHD
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel14.il" tvg-name="עכשיו 14 FHD" tvg-chno="14" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/now14.png" group-title="ערוצי ישראל",עכשיו 14 FHD
+https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הטיולים HD" tvg-chno="22" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/travel_channel_il.png" group-title="ערוצי ישראל",ערוץ הטיולים HD
+https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
+#EXTINF:-1 tvg-id="KanEducational.il" tvg-name="כאן חינוכית 23 FHD" tvg-chno="23" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan_hinuchit.png" group-title="ילדים ונוער (בעברית)",כאן חינוכית 23 FHD
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ מכאן 33 FHD" tvg-chno="33" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/makan33.png" group-title="ערוצי ישראל",ערוץ מכאן 33 FHD
+https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ ספורט 5 4K UHD" tvg-chno="36" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5.png" group-title="ספורט",ערוץ ספורט 5 4K UHD
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HOT ערוץ החופש HD" tvg-chno="79" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hot_vacation.png" group-title="ערוצי ישראל",HOT ערוץ החופש HD
+https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Shelanu.TV – ערוץ שלנו HD" tvg-chno="80" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/shelanu_tv.png" group-title="ערוצי ישראל",Shelanu.TV – ערוץ שלנו HD
+https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8
+#EXTINF:-1 tvg-id="ILTV.fr" tvg-name="ILTV ישראל בצרפתית" tvg-chno="81" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/iltv_fr.png" group-title="ערוצי ישראל",ILTV ישראל בצרפתית
+https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="JLTV טלוויזיה יהודית HD" tvg-chno="82" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jltv.png" group-title="ערוצי ישראל",JLTV טלוויזיה יהודית HD
+https://jlt-jltv-xumo.otteravision.com/jlt/jltv/jltv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Angel TV Hebrew HD" tvg-chno="83" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/angel_tv_hebrew_hd.png" group-title="ערוצי ישראל",Angel TV Hebrew HD
+https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="כאן 11 – כתוביות" tvg-chno="84" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kan11_subs.png" group-title="ערוצי ישראל",כאן 11 – כתוביות
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11_subs/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="רשת 13 – נגיש" tvg-chno="85" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13.png" group-title="ערוצי ישראל",רשת 13 – נגיש
+https://reshet.g-mana.live/media/4607e158-e4d4-4e18-9160-3dc3ea9bc677/mainManifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הכנסת – נגיש" tvg-chno="86" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/knesset_access.png" group-title="ערוצי ישראל",ערוץ הכנסת – נגיש
+https://kneset.gostreaming.tv/p2-Accessibility/_definst_/myStream/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="הכותל המערבי – שידור חי 24/7 HD" tvg-chno="90" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kotel_live_il.png" group-title="מסורת וקהילה",הכותל המערבי – שידור חי 24/7 HD
+https://cdn1.cast-tv.com/23595/Live_Kotel3_ABR/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="רשת 13 ערוץ הנופש HD" tvg-chno="91" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13_nofesh_il.png" group-title="ערוצי ישראל",רשת 13 ערוץ הנופש HD
+https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="רשת 13 ערוץ הריאליטי HD" tvg-chno="92" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/reshet13_reality_il.png" group-title="ערוצי ישראל",רשת 13 ערוץ הריאליטי HD
+https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הכנסת – שפת הסימנים ונגישות" tvg-chno="93" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/knesset_subs_il.png" group-title="ערוצי ישראל",ערוץ הכנסת – שפת הסימנים ונגישות
+https://kneset.gostreaming.tv/p2-Accessibility/_definst_/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Ynet Live 2 – שידורי חדשות" tvg-chno="94" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ynet_live_2_il.png" group-title="ערוצי ישראל",Ynet Live 2 – שידורי חדשות
+https://ynet-live-02.ynet-pic1.yit.co.il/ynet/live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו הראשון 89.1FM – וידאו חי" tvg-chno="95" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_891_video_il.png" group-title="ערוצי ישראל",הרדיו הראשון 89.1FM – וידאו חי
+https://cdn.cybercdn.live/Pervoia/Video/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="רדיו לב המדינה 91FM – וידאו חי" tvg-chno="96" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_91fm_video_il.png" group-title="ערוצי ישראל",רדיו לב המדינה 91FM – וידאו חי
+https://cdn.cybercdn.live/Lev_Hamedina/Video/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="i24NEWS צרפתית ישראל FHD" tvg-chno="98" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_fr_il.png" group-title="ערוצי ישראל",i24NEWS צרפתית ישראל FHD
+https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ספורט 5 – שידור חי" tvg-chno="113" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sport5_live.png" group-title="ספורט",ספורט 5 – שידור חי
+https://rgelive.akamaized.net/hls/live/2043095/live3/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Red Bull TV Extreme Sports FHD" tvg-chno="114" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/eurosport_1_il.png" group-title="ספורט",Red Bull TV Extreme Sports FHD
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bon Appétit HD – ערוץ הבישול בון אפטיט" tvg-chno="176" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bon_appetit_hd.png" group-title="ערוצי אוכל",Bon Appétit HD – ערוץ הבישול בון אפטיט
+https://bonappetit-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Gusto TV FHD – ערוץ האוכל העולמי גוסטו" tvg-chno="177" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/gusto_tv_hd.png" group-title="ערוצי אוכל",Gusto TV FHD – ערוץ האוכל העולמי גוסטו
+https://e75fc053c0d2406fb74cdd71d77e1a7f.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/RakutenTV-eu_GustoTV/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TV5MONDE Chefs HD – שפים וגסטרונומיה" tvg-chno="180" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/tv5monde_chefs_hd.png" group-title="ערוצי אוכל",TV5MONDE Chefs HD – שפים וגסטרונומיה
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cooking Panda HD – מתכונים ובישול" tvg-chno="181" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/cooking_panda_hd.png" group-title="ערוצי אוכל",Cooking Panda HD – מתכונים ובישול
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=46
+#EXTINF:-1 tvg-id="" tvg-name="i24NEWS English World HD" tvg-chno="183" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_en.png" group-title="חדשות מהעולם",i24NEWS English World HD
+https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky News UK FHD" tvg-chno="184" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png" group-title="חדשות מהעולם",Sky News UK FHD
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/17501/sde-fast-skynews/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky News Australia Extra 1 HD" tvg-chno="185" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png" group-title="חדשות מהעולם",Sky News Australia Extra 1 HD
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky News Australia Extra 2 HD" tvg-chno="186" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png" group-title="חדשות מהעולם",Sky News Australia Extra 2 HD
+https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky News Australia Extra 3 HD" tvg-chno="187" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png" group-title="חדשות מהעולם",Sky News Australia Extra 3 HD
+https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DW News English HD" tvg-chno="188" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/dw_english.png" group-title="חדשות מהעולם",DW News English HD
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="BFMTV.fr" tvg-name="BFM TV HD (France)" tvg-chno="189" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bfmtv.png" group-title="חדשות מהעולם",BFM TV HD (France)
+https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
+#EXTINF:-1 tvg-id="BFMTechCo.fr" tvg-name="BFM Tech & Co HD" tvg-chno="190" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bfm_tech.png" group-title="חדשות מהעולם",BFM Tech & Co HD
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE
+#EXTINF:-1 tvg-id="" tvg-name="BBC News World FHD" tvg-chno="192" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bbc_news_hd.png" group-title="חדשות מהעולם",BBC News World FHD
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CNN International HD" tvg-chno="193" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/cnn_intl_hd.png" group-title="חדשות מהעולם",CNN International HD
+https://jmp2.uk/plu-5421f71da6af422839419cb3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FOX LiveNOW News HD" tvg-chno="195" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/fox_livenow_hd.png" group-title="חדשות מהעולם",FOX LiveNOW News HD
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBS News 24/7 FHD" tvg-chno="196" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/cbs_news_hd.png" group-title="חדשות מהעולם",CBS News 24/7 FHD
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bloomberg TV+ Business FHD" tvg-chno="197" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/bloomberg_tv_hd.png" group-title="חדשות מהעולם",Bloomberg TV+ Business FHD
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Newsmax TV HD" tvg-chno="199" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/newsmax_hd.png" group-title="חדשות מהעולם",Newsmax TV HD
+https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TRT World News FHD" tvg-chno="200" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/trt_world_hd.png" group-title="חדשות מהעולם",TRT World News FHD
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN News English FHD" tvg-chno="201" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/cgtn_news_hd.png" group-title="חדשות מהעולם",CGTN News English FHD
+https://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100FM – אולפן וידאו HD" tvg-chno="207" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_video.png" group-title="מוזיקה",רדיוס 100FM – אולפן וידאו HD
+https://cdn.cybercdn.live/Radios_100FM/Video/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Folk TV HD (סקיי פולק)" tvg-chno="208" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/sky_news.png" group-title="מוזיקה",Sky Folk TV HD (סקיי פולק)
+https://skyfolk.mk/live.m3u8
+#EXTINF:-1 tvg-id="Hidabroot.il" tvg-name="ערוץ הידברות 97 HD" tvg-chno="213" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hidabroot.png" group-title="מסורת וקהילה",ערוץ הידברות 97 HD
+https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8
+#EXTINF:-1 tvg-id="KabbalahTV.il" tvg-name="ערוץ קבלה לעם 66 HD" tvg-chno="214" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="מסורת וקהילה",ערוץ קבלה לעם 66 HD
+https://edge1.il.kab.tv/live/tv66-heb-high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – צרפתית HD" tvg-chno="215" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_fr_il.png" group-title="מסורת וקהילה",קבלה לעם – צרפתית HD
+https://edge1.il.kab.tv/live/fre-high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – גרמנית HD" tvg-chno="216" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_de_il.png" group-title="מסורת וקהילה",קבלה לעם – גרמנית HD
+https://edge1.il.kab.tv/live/ger-high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם – איטלקית HD" tvg-chno="217" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_it_il.png" group-title="מסורת וקהילה",קבלה לעם – איטלקית HD
+https://edge1.il.kab.tv/live/ita-high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Jai TV – טלוויזיה יהודית וישראלית" tvg-chno="218" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/jaitv_il.png" group-title="מסורת וקהילה",Jai TV – טלוויזיה יהודית וישראלית
+https://vivo.solumedia.com:19360/jaitv/jaitv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Baby Shark TV (בייבי שארק לילדים)" tvg-chno="352" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/babyshark_tv_hd.png" group-title="ילדים מהעולם",Baby Shark TV (בייבי שארק לילדים)
+https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ בייבי BabyTV Global HD" tvg-chno="353" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/babytv_global_hd.png" group-title="ילדים מהעולם",ערוץ בייבי BabyTV Global HD
+https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ זו-מו לילדים (ZooMoo HD)" tvg-chno="354" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/zoomoo_kids_hd.png" group-title="ילדים מהעולם",ערוץ זו-מו לילדים (ZooMoo HD)
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="LegoChannel.us" tvg-name="ערוץ לגו Lego Channel HD" tvg-chno="362" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/lego_channel_hd.png" group-title="ילדים מהעולם",ערוץ לגו Lego Channel HD
+https://dltiqboxjw21d.cloudfront.net/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="beIN SPORTS XTRA FHD" tvg-chno="364" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/beinsports_xtra_fhd.png" group-title="ספורט",beIN SPORTS XTRA FHD
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="PGA Tour Golf Live FHD" tvg-chno="365" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/pga_tour_golf_fhd.png" group-title="ספורט",PGA Tour Golf Live FHD
+https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Vevo Pop Music Hits FHD" tvg-chno="366" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vevo_pop_live_fhd.png" group-title="מוזיקה",Vevo Pop Music Hits FHD
+https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBS Sports HQ FHD" tvg-chno="367" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/cbs_sports_hq_fhd.png" group-title="ספורט",CBS Sports HQ FHD
+https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Crunchyroll Anime HD" tvg-chno="371" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/crunchyroll_anime.png" group-title="ילדים מהעולם",Crunchyroll Anime HD
+https://jmp2.uk/stvp-US2000018YI
+#EXTINF:-1 tvg-id="" tvg-name="PBS Kids HD" tvg-chno="372" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/pbs_kids.png" group-title="ילדים מהעולם",PBS Kids HD
+https://jmp2.uk/stvp-USBC3600013PC
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הקומדיה הישראלי HD" tvg-chno="373" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/comedy_channel.png" group-title="ערוצי ישראל",ערוץ הקומדיה הישראלי HD
+https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ קבלה לעם שידור חי HD" tvg-chno="374" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah.png" group-title="ערוצי ישראל",ערוץ קבלה לעם שידור חי HD
+https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Sky Sports F1 HD (פורמולה 1 שידור חי)" tvg-chno="375" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/formula1.png" group-title="ספורט" http-referrer="https://stmify.com/",Sky Sports F1 HD (פורמולה 1 שידור חי)
+#EXTVLCOPT:http-referrer=https://stmify.com/
+https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מוטורוויז'ן Motorvision HD" tvg-chno="376" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/motorvision_hd.png" group-title="ספורט",מוטורוויז'ן Motorvision HD
+https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ מרוצים RACER International HD" tvg-chno="378" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/racer_international_hd.png" group-title="ספורט",ערוץ מרוצים RACER International HD
+https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ PowerNation TV מנועים ומוטורספורט" tvg-chno="379" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/powernation.png" group-title="ספורט",ערוץ PowerNation TV מנועים ומוטורספורט
+https://amg01258-raycomsports-powernationau-samsungau-18bwc.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ 16 ישראל HD" tvg-chno="381" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ch16_immergo_il.png" group-title="ערוצי ישראל",ערוץ 16 ישראל HD
+https://ch16israel-cdn.encoders.immergo.tv/2/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ i24NEWS עברית HD" tvg-chno="382" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_he.png" group-title="ערוצי ישראל",ערוץ i24NEWS עברית HD
+https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הלא TV HD (Hala TV)" tvg-chno="411" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/hala_tv_il.png" group-title="ערוצי ישראל",ערוץ הלא TV HD (Hala TV)
+https://stream.panet.com/edge/halaTV/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קופה ראשית FHD (VOD)" tvg-chno="501" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_checkout.png" group-title="סדרות לצפייה ישירה",קופה ראשית FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2246979/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="מנאייכ FHD (VOD)" tvg-chno="502" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_manayek.jpg" group-title="סדרות לצפייה ישירה",מנאייכ FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_4a6kir7n/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="טהרן FHD (VOD)" tvg-chno="503" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_tehran.jpg" group-title="סדרות לצפייה ישירה",טהרן FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_5kuznpwi/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="היהודים באים FHD (VOD)" tvg-chno="504" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_hayehudim_baim.jpg" group-title="סדרות לצפייה ישירה",היהודים באים FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_2g3g8n3j/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="המפקדת FHD (VOD)" tvg-chno="505" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_hamefakedet.jpg" group-title="סדרות לצפייה ישירה",המפקדת FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2216527/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="בואו לאכול איתי FHD (VOD)" tvg-chno="506" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_bo_nechol.jpg" group-title="סדרות לצפייה ישירה",בואו לאכול איתי FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2214986/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="כראמל FHD (VOD)" tvg-chno="507" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_cramel.jpg" group-title="סדרות לצפייה ישירה",כראמל FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1948788/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="זהו זה! FHD (VOD)" tvg-chno="508" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_zehu_ze.jpg" group-title="סדרות לצפייה ישירה",זהו זה! FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/2197024/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="חזרות FHD (VOD)" tvg-chno="509" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_rehearsals.jpg" group-title="סדרות לצפייה ישירה",חזרות FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_817geznm/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="שעת נעילה FHD (VOD)" tvg-chno="510" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/vod_valley_of_tears.jpg" group-title="סדרות לצפייה ישירה",שעת נעילה FHD (VOD)
+https://r.il.cdn-redge.media/webcache/gorigin/hls/oil/kancdn/vod/1_ajaped1u/LIBCODER_SMOOTH_1080_KAN/Manifest.ism/playlist.m3u8?fmp4
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ 9 ישראל HD" tvg-chno="513" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/ch9.png" group-title="ערוצי ישראל",ערוץ 9 ישראל HD
+https://contact.gostreaming.tv/Con-11/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ i24NEWS ערבית HD" tvg-chno="515" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/i24news_ar.png" group-title="חדשות מהעולם",ערוץ i24NEWS ערבית HD
+https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ קבלה לעם ברוסית HD" tvg-chno="527" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/kabbalah_tv_ru_il.png" group-title="מסורת וקהילה",ערוץ קבלה לעם ברוסית HD
+https://edge3.uk.kab.tv/live/tv66-rus-high/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הריאליטי הישראלי HD" tvg-chno="531" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/partner_reality_il.png" group-title="סרטים וסדרות",ערוץ הריאליטי הישראלי HD
+https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו הטוב 106.4FM (The Best Radio)" tvg-chno="533" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radio_best_1064.png" group-title="רדיו ישראלי",הרדיו הטוב 106.4FM (The Best Radio)
+https://cdna.streamgates.net/TheBest/live/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="הרדיו הראשון 89.1FM (Первое радио)" tvg-chno="534" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/pervoe_radio.png" group-title="רדיו ישראלי",הרדיו הראשון 89.1FM (Первое радио)
+https://cdn.cybercdn.live/Pervoia/Audio/icecast.audio
+#EXTINF:-1 tvg-id="" tvg-name="רדיוס 100% רוסית 89.1 (Radios Russian)" tvg-chno="535" tvg-logo="https://dor2500.github.io/israel-tv-plus/assets/logos/radios_russian_891.png" group-title="רדיו ישראלי",רדיוס 100% רוסית 89.1 (Radios Russian)
+https://gb25.streamgates.net/radios-audio/891Digital/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="הרשת הישראלית – The Israeli Network HD" tvg-chno="536" tvg-logo="" group-title="ערוצי ישראל",הרשת הישראלית – The Israeli Network HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Moonbug Kids HD (קוקומלון ומונבאג קידס)" tvg-chno="539" tvg-logo="" group-title="ילדים מהעולם",Moonbug Kids HD (קוקומלון ומונבאג קידס)
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Peppa Pig TV (פפה פיג 24/7)" tvg-chno="540" tvg-logo="" group-title="ילדים מהעולם",Peppa Pig TV (פפה פיג 24/7)
+https://jmp2.uk/plu-5d14fb6c84dd37df3b4290c5.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Smurf TV (הדרדסים 24/7)" tvg-chno="541" tvg-logo="" group-title="ילדים מהעולם",Smurf TV (הדרדסים 24/7)
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065
+#EXTINF:-1 tvg-id="" tvg-name="Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)" tvg-chno="542" tvg-logo="" group-title="ילדים מהעולם",Nick Jr. Pluto TV HD (ניק ג'וניור עולמי)
+https://jmp2.uk/plu-5ca6748a37b88b269472dad9.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Nickelodeon Pluto TV HD (ניקלודיאון עולמי)" tvg-chno="543" tvg-logo="" group-title="ילדים מהעולם",Nickelodeon Pluto TV HD (ניקלודיאון עולמי)
+https://jmp2.uk/plu-5ca673e0d0bd6c2689c94ce3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NickToons Pluto TV HD (ניקטונס)" tvg-chno="544" tvg-logo="" group-title="ילדים מהעולם",NickToons Pluto TV HD (ניקטונס)
+https://jmp2.uk/plu-645951c0e94c38000802d2cb.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="BBC Earth HD (טבע ומדע)" tvg-chno="545" tvg-logo="" group-title="טבע ודוקו",BBC Earth HD (טבע ומדע)
+https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="History Hit HD (היסטוריה)" tvg-chno="546" tvg-logo="" group-title="טבע ודוקו",History Hit HD (היסטוריה)
+https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NatureTime HD (עולם הטבע)" tvg-chno="547" tvg-logo="" group-title="טבע ודוקו",NatureTime HD (עולם הטבע)
+https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Love The Planet HD (כדור הארץ)" tvg-chno="548" tvg-logo="" group-title="טבע ודוקו",Love The Planet HD (כדור הארץ)
+https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Love Pets HD (חיות מחמד וטבע)" tvg-chno="549" tvg-logo="" group-title="טבע ודוקו",Love Pets HD (חיות מחמד וטבע)
+https://amg01576-blueskyeenterta-lovepetsemea-samsungse-ctamh.amagi.tv/playlist/amg01576-blueskyeenterta-lovepetsemea-samsungse/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="INWILD HD (חיות בר)" tvg-chno="550" tvg-logo="" group-title="טבע ודוקו",INWILD HD (חיות בר)
+https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="AMC Thrillers HD (סרטי מתח)" tvg-chno="551" tvg-logo="" group-title="סרטים וסדרות",AMC Thrillers HD (סרטי מתח)
+https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ARTFLIX Movie Classics HD (קלאסיקות)" tvg-chno="552" tvg-logo="" group-title="סרטים וסדרות",ARTFLIX Movie Classics HD (קלאסיקות)
+https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="70s Cinema (קולנוע שנות ה-70)" tvg-chno="553" tvg-logo="" group-title="סרטים וסדרות",70s Cinema (קולנוע שנות ה-70)
+https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="80s Rewind (קולנוע שנות ה-80)" tvg-chno="554" tvg-logo="" group-title="סרטים וסדרות",80s Rewind (קולנוע שנות ה-80)
+https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="90s Throwback (קולנוע שנות ה-90)" tvg-chno="555" tvg-logo="" group-title="סרטים וסדרות",90s Throwback (קולנוע שנות ה-90)
+https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="00s Replay (קולנוע שנות ה-2000)" tvg-chno="556" tvg-logo="" group-title="סרטים וסדרות",00s Replay (קולנוע שנות ה-2000)
+https://jmp2.uk/plu-62ba60f059624e000781c436.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="חלל בשידור חי (Space Live 4K)" tvg-chno="561" tvg-logo="https://static.frequency.com/studio/itv/channels/1224-400x200.png" group-title="טבע ודוקו",חלל בשידור חי (Space Live 4K)
+https://linear-1224.frequency.stream/dist/lg-uk/1224/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ספארי חי באפריקה (WildEarth)" tvg-chno="562" tvg-logo="https://i.imgur.com/Vhv5gjN.png" group-title="טבע ודוקו",ספארי חי באפריקה (WildEarth)
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="אווירה ורגיעה (ZenLIFE)" tvg-chno="563" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="טבע ודוקו",אווירה ורגיעה (ZenLIFE)
+https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="טבע פראי (Love Nature)" tvg-chno="564" tvg-logo="https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png" group-title="טבע ודוקו",טבע פראי (Love Nature)
+https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="טבע ונופים (Better Life)" tvg-chno="565" tvg-logo="https://i.imgur.com/D8Vuw6I.png" group-title="טבע ודוקו",טבע ונופים (Better Life)
+https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סמית׳סוניאן דוקו (Smithsonian)" tvg-chno="566" tvg-logo="https://i.imgur.com/Kt5j8Vr.png" group-title="טבע ודוקו",סמית׳סוניאן דוקו (Smithsonian)
+https://jmp2.uk/plu-5f21ea08007a49000762d349.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ המדע (Pluto Science)" tvg-chno="567" tvg-logo="https://i.imgur.com/uhunRoU.png" group-title="טבע ודוקו",ערוץ המדע (Pluto Science)
+https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="דוקו עולמי (DocuBay)" tvg-chno="568" tvg-logo="https://i.imgur.com/OGyeLLR.png" group-title="טבע ודוקו",דוקו עולמי (DocuBay)
+https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="דוקומנטרי+ (Documentary+)" tvg-chno="569" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="טבע ודוקו",דוקומנטרי+ (Documentary+)
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="טיולים בעולם (INTRAVEL)" tvg-chno="570" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png" group-title="טבע ודוקו",טיולים בעולם (INTRAVEL)
+https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="פיפ״א+ כדורגל (FIFA+)" tvg-chno="571" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="ספורט",פיפ״א+ כדורגל (FIFA+)
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ספורט אקסטרים (FUEL TV)" tvg-chno="572" tvg-logo="https://i.imgur.com/I8mviBy.png" group-title="ספורט",ספורט אקסטרים (FUEL TV)
+https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="בלטור MMA (Bellator)" tvg-chno="574" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="ספורט",בלטור MMA (Bellator)
+https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מרוצי מוטורספורט (FloRacing)" tvg-chno="575" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="ספורט",מרוצי מוטורספורט (FloRacing)
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DAZN חצים (DAZN Darts)" tvg-chno="576" tvg-logo="https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png" group-title="ספורט",DAZN חצים (DAZN Darts)
+https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="גולף עולמי (Golf Kingdom)" tvg-chno="577" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="ספורט",גולף עולמי (Golf Kingdom)
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סאות׳ פארק 24/7 (South Park)" tvg-chno="578" tvg-logo="https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png" group-title="סרטים וסדרות",סאות׳ פארק 24/7 (South Park)
+https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קומדי סנטרל רוסט (CC Roast)" tvg-chno="579" tvg-logo="https://images.pluto.tv/channels/6641fd41b18d700008e7e2b8/colorLogoPNG.png" group-title="סרטים וסדרות",קומדי סנטרל רוסט (CC Roast)
+https://jmp2.uk/plu-6641fd41b18d700008e7e2b8.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סטנדאפ נקי (Dry Bar Comedy)" tvg-chno="580" tvg-logo="https://i.imgur.com/3N2C60N.png" group-title="סרטים וסדרות",סטנדאפ נקי (Dry Bar Comedy)
+https://drybar-drybarcomedy-1-au.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קומדיה בריטית (British Comedy)" tvg-chno="581" tvg-logo="https://images.pluto.tv/channels/638e11951177840007fdd6b2/colorLogoPNG_1745597179027.png" group-title="סרטים וסדרות",קומדיה בריטית (British Comedy)
+https://jmp2.uk/plu-638e11951177840007fdd6b2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סרטים קלאסיים (Classic Movies)" tvg-chno="582" tvg-logo="" group-title="סרטים וסדרות",סרטים קלאסיים (Classic Movies)
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סרטי אקשן (50 Cent Action)" tvg-chno="583" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bcfb9977-809f-49ae-acc7-430f2c6ffb26/50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png" group-title="סרטים וסדרות",סרטי אקשן (50 Cent Action)
+https://jmp2.uk/plu-68487fb3f212bedacf5a53e3.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MTV להיטי פופ (MTV Pop)" tvg-chno="584" tvg-logo="https://images.pluto.tv/channels/6047fbdbbb776a0007e7f2ff/colorLogoPNG.png" group-title="מוזיקה",MTV להיטי פופ (MTV Pop)
+https://jmp2.uk/plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="MTV שירים חדשים (MTV New)" tvg-chno="585" tvg-logo="https://images.pluto.tv/channels/6541010f770cf1000866be98/colorLogoPNG.png" group-title="מוזיקה",MTV שירים חדשים (MTV New)
+https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הרוק (NOW Rock)" tvg-chno="586" tvg-logo="https://i.imgur.com/GuM4GnX.png" group-title="מוזיקה",ערוץ הרוק (NOW Rock)
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מוזיקה אלקטרונית (Clubbing TV)" tvg-chno="587" tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="מוזיקה",מוזיקה אלקטרונית (Clubbing TV)
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="פסקולים מסרטים (Movie Music)" tvg-chno="588" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2CSpCdAxnLpqebMLZh6h7vMPk6LYpdqkVHA&s" group-title="מוזיקה",פסקולים מסרטים (Movie Music)
+https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מוזיקה קלאסית (Classica)" tvg-chno="589" tvg-logo="https://i.imgur.com/bLjmQTU.png" group-title="מוזיקה",מוזיקה קלאסית (Classica)
+https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ABC News Live HD" tvg-chno="590" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png" group-title="חדשות מהעולם",ABC News Live HD
+https://jmp2.uk/plu-6508be683a0d700008c534e4.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CBS News 24/7 HD" tvg-chno="591" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png" group-title="חדשות מהעולם",CBS News 24/7 HD
+https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Al Jazeera English HD" tvg-chno="592" tvg-logo="https://i.imgur.com/7bRVpnu.png" group-title="חדשות מהעולם",Al Jazeera English HD
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="NHK World יפן HD" tvg-chno="593" tvg-logo="https://i.imgur.com/4ESi2La.png" group-title="חדשות מהעולם",NHK World יפן HD
+https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bloomberg TV+ כלכלה ועסקים" tvg-chno="594" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="כלכלה ועסקים",Bloomberg TV+ כלכלה ועסקים
+https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bloomberg Originals דוקו ועסקים" tvg-chno="595" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" group-title="כלכלה ועסקים",Bloomberg Originals דוקו ועסקים
+https://bloomberg.com/media-manifest/streams/qt.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Bloomberg Europe שוק ההון" tvg-chno="596" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="כלכלה ועסקים",Bloomberg Europe שוק ההון
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CGTN Global Business" tvg-chno="597" tvg-logo="https://i.imgur.com/qBmomnF.png" group-title="כלכלה ועסקים",CGTN Global Business
+https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ לגו לילדים (LEGO Kids TV)" tvg-chno="598" tvg-logo="https://i.imgur.com/tMfEsVr.png" group-title="ילדים מהעולם",ערוץ לגו לילדים (LEGO Kids TV)
+https://jmp2.uk/plu-60fb01a24795a6000762fe83.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="גארפילד וחברים 24/7 (Garfield)" tvg-chno="599" tvg-logo="https://i.imgur.com/evzfe9C.png" group-title="ילדים מהעולם",גארפילד וחברים 24/7 (Garfield)
+https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קרטוניטו לילדים (Cartoonito HD)" tvg-chno="600" tvg-logo="https://i.imgur.com/6vYWCD0.png" group-title="ילדים מהעולם",קרטוניטו לילדים (Cartoonito HD)
+https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ המצוירים (Kartoon Channel!)" tvg-chno="601" tvg-logo="https://i.imgur.com/1luzP3T.png" group-title="ילדים מהעולם",ערוץ המצוירים (Kartoon Channel!)
+https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מצוירים קלאסיים (MeTV Toons)" tvg-chno="602" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" group-title="ילדים מהעולם",מצוירים קלאסיים (MeTV Toons)
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סוניק הקיפוד 24/7 (Sonic TV)" tvg-chno="603" tvg-logo="https://i.imgur.com/TKhRlrR.png" group-title="ילדים מהעולם",סוניק הקיפוד 24/7 (Sonic TV)
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
+#EXTINF:-1 tvg-id="" tvg-name="נארוטו 24/7 (Naruto)" tvg-chno="604" tvg-logo="https://i.imgur.com/M8X3Kvc.png" group-title="ילדים מהעולם",נארוטו 24/7 (Naruto)
+https://d21vn5eki5qsdi.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="נארוטו שיפודן 24/7 (Shippuden)" tvg-chno="605" tvg-logo="https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png" group-title="ילדים מהעולם",נארוטו שיפודן 24/7 (Shippuden)
+https://jmp2.uk/plu-64c92f965580090008084968.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ אנימה (Anime x HIDIVE)" tvg-chno="606" tvg-logo="https://i.imgur.com/v0BlxCa.png" group-title="ילדים מהעולם",ערוץ אנימה (Anime x HIDIVE)
+https://jmp2.uk/plu-6793eaa4bc03978b9bc63db1.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="אנימה רטרו קלאסית (RetroCrush)" tvg-chno="607" tvg-logo="https://i.imgur.com/M40b4YI.png" group-title="ילדים מהעולם",אנימה רטרו קלאסית (RetroCrush)
+https://linear-899.frequency.stream/dist/cineverse/899/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סרטי אנימה (Pluto Anime Movies)" tvg-chno="608" tvg-logo="https://images.pluto.tv/channels/67ed8f7e443f0671bc2b2368/colorLogoPNG.png" group-title="ילדים מהעולם",סרטי אנימה (Pluto Anime Movies)
+https://jmp2.uk/plu-67ed8f7e443f0671bc2b2368.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="זירת הפשע 24/7 (CSI)" tvg-chno="609" tvg-logo="https://i.imgur.com/xLLNEfA.png" group-title="סרטים וסדרות",זירת הפשע 24/7 (CSI)
+https://jmp2.uk/plu-5efbd29e4aa26700076c0d06.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="זירת הפשע מיאמי (CSI: Miami)" tvg-chno="610" tvg-logo="https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png" group-title="סרטים וסדרות",זירת הפשע מיאמי (CSI: Miami)
+https://jmp2.uk/plu-62f54c11b3af68000702c304.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="זירת הפשע ניו יורק (CSI: NY)" tvg-chno="611" tvg-logo="https://images.pluto.tv/channels/62f54c6439183b000769fb8f/colorLogoPNG_1731837277521.png" group-title="סרטים וסדרות",זירת הפשע ניו יורק (CSI: NY)
+https://jmp2.uk/plu-62f54c6439183b000769fb8f.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="דוקטור הו קלאסי (Doctor Who)" tvg-chno="612" tvg-logo="https://i.imgur.com/JIqJQQM.png" group-title="סרטים וסדרות",דוקטור הו קלאסי (Doctor Who)
+https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="שרלוק הולמס 24/7 (Sherlock)" tvg-chno="613" tvg-logo="https://images.pluto.tv/channels/5dc2c00abfed110009d97243/colorLogoPNG.png" group-title="סרטים וסדרות",שרלוק הולמס 24/7 (Sherlock)
+https://jmp2.uk/plu-5dc2c00abfed110009d97243.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="דרמות בריטיות (BBC Drama)" tvg-chno="614" tvg-logo="https://i.imgur.com/HctHhLL.png" group-title="סרטים וסדרות",דרמות בריטיות (BBC Drama)
+https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="סאות׳ פארק: קרטמן (Cartman 24/7)" tvg-chno="615" tvg-logo="https://images.pluto.tv/channels/65df4934f7f0af0008c32545/colorLogoPNG.png" group-title="קומדיה",סאות׳ פארק: קרטמן (Cartman 24/7)
+https://jmp2.uk/plu-65df4934f7f0af0008c32545.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מופע קומדיה קלאסי (Carol Burnett)" tvg-chno="616" tvg-logo="https://i.imgur.com/1a03FlX.png" group-title="קומדיה",מופע קומדיה קלאסי (Carol Burnett)
+https://vizioaaaa-carol-burnett-vizio-xam92.amagi.tv/playlist/vizioAAAA-carol-burnett-vizio/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="איי קארלי 24/7 (iCarly)" tvg-chno="617" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" group-title="קומדיה",איי קארלי 24/7 (iCarly)
+https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ הבישול הבריטי (BBC Food)" tvg-chno="618" tvg-logo="https://i.imgur.com/kcmHcSx.png" group-title="ערוצי אוכל",ערוץ הבישול הבריטי (BBC Food)
+https://d1e9r0b71zfwk7.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="השף ג׳יימי אוליבר (Jamie Oliver)" tvg-chno="619" tvg-logo="https://i.imgur.com/4v93XUB.png" group-title="ערוצי אוכל",השף ג׳יימי אוליבר (Jamie Oliver)
+https://d3i68hpvh19xjd.cloudfront.net/JamieOliver_GB.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="אוכל וקולינריה (Tastemade)" tvg-chno="620" tvg-logo="https://i.imgur.com/xP7Ehn8.png" group-title="ערוצי אוכל",אוכל וקולינריה (Tastemade)
+https://rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv/playlist/rakutenAA-tm-intl-aus-rakuten-eu/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מטבח המבחן (Test Kitchen)" tvg-chno="621" tvg-logo="https://i.imgur.com/prMkTsZ.png" group-title="ערוצי אוכל",מטבח המבחן (Test Kitchen)
+https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="אוכל קוריאני (K-FOOD)" tvg-chno="622" tvg-logo="https://images.pluto.tv/channels/633ee9ba83c08f00076b60a6/colorLogoPNG.png" group-title="ערוצי אוכל",אוכל קוריאני (K-FOOD)
+https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="טופ גיר רכב 24/7 (Top Gear)" tvg-chno="623" tvg-logo="https://i.imgur.com/S6Su6QH.png" group-title="לייף סטייל ובידור",טופ גיר רכב 24/7 (Top Gear)
+https://amg00793-amg00793c5-vizio-us-2666.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbctopgear8minother-vizious/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="עולם הרכב והמרוצים (Motorvision FHD)" tvg-chno="624" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="לייף סטייל ובידור",עולם הרכב והמרוצים (Motorvision FHD)
+https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מכוניות על (Cars.TV)" tvg-chno="625" tvg-logo="https://i.imgur.com/JLSHiTp.png" group-title="לייף סטייל ובידור",מכוניות על (Cars.TV)
+https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מרדפי מכוניות בשידור חי (Car Chase)" tvg-chno="626" tvg-logo="https://images.pluto.tv/channels/65244c403fd33c0008ffff31/colorLogoPNG.png" group-title="לייף סטייל ובידור",מרדפי מכוניות בשידור חי (Car Chase)
+https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="דיל או לא דיל 24/7 (Deal or No Deal)" tvg-chno="627" tvg-logo="https://i.imgur.com/lZvNXA1.png" group-title="לייף סטייל ובידור",דיל או לא דיל 24/7 (Deal or No Deal)
+https://amg00627-banijaygroup-dealornodeal-samsungau-si7xg.amagi.tv/playlist/amg00627-banijaygroup-dealornodeal-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="אפקט הפחד 24/7 (Fear Factor)" tvg-chno="628" tvg-logo="https://i.imgur.com/CIYnLWz.png" group-title="לייף סטייל ובידור",אפקט הפחד 24/7 (Fear Factor)
+https://amg00627-banijaygroup-fearfactor-samsungau-9vdod.amagi.tv/playlist/amg00627-banijaygroup-fearfactor-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ווייפאאוט אקסטרים (Wipeout)" tvg-chno="629" tvg-logo="https://i.imgur.com/UDeCRW1.png" group-title="לייף סטייל ובידור",ווייפאאוט אקסטרים (Wipeout)
+https://amg00627-banijaygroup-wipeoutxtraau-samsungau-ashbl.amagi.tv/playlist/amg00627-banijaygroup-wipeoutxtraau-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="עיצוב הבית והגינה (BBC Home)" tvg-chno="630" tvg-logo="https://i.imgur.com/rC0pi1D.png" group-title="לייף סטייל ובידור",עיצוב הבית והגינה (BBC Home)
+https://d11r33s5i066xh.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ערוץ האופנה פריז (FashionTV)" tvg-chno="631" tvg-logo="https://i.imgur.com/GFTAN5Q.png" group-title="לייף סטייל ובידור",ערוץ האופנה פריז (FashionTV)
+https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="עיצוב ואדריכלות (Design Network)" tvg-chno="632" tvg-logo="https://i.imgur.com/J5YJ3r3.png" group-title="לייף סטייל ובידור",עיצוב ואדריכלות (Design Network)
+https://amg00441-amg00441c1-rakuten-us-6050.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="מסעות בעולם (BBC Travel)" tvg-chno="633" tvg-logo="https://i.imgur.com/QiuYWs9.png" group-title="טיולים והרפתקאות",מסעות בעולם (BBC Travel)
+https://jmp2.uk/plu-60e4519e6873180007d3cddb.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קולינריה וטיולים (Tastemade Travel)" tvg-chno="634" tvg-logo="https://i.imgur.com/8s6aRwv.png" group-title="טיולים והרפתקאות",קולינריה וטיולים (Tastemade Travel)
+https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="קבלה לעם (ערוץ 66) HD" tvg-chno="635" tvg-logo="" group-title="מסורת וקהילה",קבלה לעם (ערוץ 66) HD
+https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8

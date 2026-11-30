@@ -20,6 +20,11 @@
       "id": "iptv-org-heb",
       "label": "iptv-org Hebrew",
       "url": "https://iptv-org.github.io/iptv/languages/heb.m3u"
+    },
+    {
+      "id": "israeltvplus",
+      "label": "IsraelTV+",
+      "url": "data/israeltvplus.m3u"
     }
   ]
 }

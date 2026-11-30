@@ -31,7 +31,7 @@ BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTM
 
 MANIFEST = {
     "id": "community.iptv.israel.extended",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "name": "Israeli TV Extended",
     "description": "Extended live Israeli TV: channels, movies, kids and more from several public playlists, with multiple sources per channel. Updated automatically.",
     "resources": ["catalog", "meta", "stream"],

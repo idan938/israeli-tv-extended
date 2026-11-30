@@ -36,20 +36,90 @@
     "movies_classics": "Classics.il"
   },
   "channels": {
-    "5Max.il":           {"name": "5Max",            "genres": ["Sports"]},
-    "One1.il":           {"name": "ONE 1",           "genres": ["Sports"]},
-    "EretzNehederet.il": {"name": "Eretz Nehederet", "genres": ["Entertainment"]},
-    "Vamos.il":          {"name": "Vamos",           "genres": ["Series"]},
-    "Music24.il":        {"name": "Music 24",        "genres": ["Music"]},
-    "Karaoke.il":        {"name": "Karaoke Channel", "genres": ["Music"]},
-    "Yoyo.il":           {"name": "Yoyo",            "genres": ["Kids"]},
-    "Logi.il":           {"name": "Logi",            "genres": ["Kids"]},
-    "Yalduti.il":        {"name": "Yalduti",         "genres": ["Kids"]},
-    "Fomo.il":           {"name": "FOMO",            "genres": ["Kids"]},
-    "Beautyz.il":        {"name": "Beautyz",         "genres": ["Lifestyle"]},
-    "Daystar.il":        {"name": "Daystar",         "genres": ["Religious"]},
-    "APlus.il":          {"name": "A+",              "genres": ["Lifestyle"]},
-    "Classics.il":       {"name": "Classics",        "genres": ["Movies"]}
+    "5Max.il": {
+      "name": "5Max",
+      "genres": [
+        "Sports"
+      ]
+    },
+    "One1.il": {
+      "name": "ONE 1",
+      "genres": [
+        "Sports"
+      ]
+    },
+    "EretzNehederet.il": {
+      "name": "Eretz Nehederet",
+      "genres": [
+        "Entertainment"
+      ]
+    },
+    "Vamos.il": {
+      "name": "Vamos",
+      "genres": [
+        "Series"
+      ]
+    },
+    "Music24.il": {
+      "name": "Music 24",
+      "genres": [
+        "Music"
+      ]
+    },
+    "Karaoke.il": {
+      "name": "Karaoke Channel",
+      "genres": [
+        "Music"
+      ]
+    },
+    "Yoyo.il": {
+      "name": "Yoyo",
+      "genres": [
+        "Kids"
+      ]
+    },
+    "Logi.il": {
+      "name": "Logi",
+      "genres": [
+        "Kids"
+      ]
+    },
+    "Yalduti.il": {
+      "name": "Yalduti",
+      "genres": [
+        "Kids"
+      ]
+    },
+    "Fomo.il": {
+      "name": "FOMO",
+      "genres": [
+        "Kids"
+      ]
+    },
+    "Beautyz.il": {
+      "name": "Beautyz",
+      "genres": [
+        "Lifestyle"
+      ]
+    },
+    "Daystar.il": {
+      "name": "Daystar",
+      "genres": [
+        "Religious"
+      ]
+    },
+    "APlus.il": {
+      "name": "A+",
+      "genres": [
+        "Lifestyle"
+      ]
+    },
+    "Classics.il": {
+      "name": "Classics",
+      "genres": [
+        "Movies"
+      ]
+    }
   },
   "genres": {
     "Undefined": "Other",
@@ -59,6 +129,22 @@
     "ONE": "Sports",
     "VIVA": "Series",
     "Reality & Content": "Entertainment",
-    "Music & Entertainment": "Music"
+    "Music & Entertainment": "Music",
+    "ערוצי ישראל": "General",
+    "ילדים ונוער (בעברית)": "Kids",
+    "ילדים מהעולם": "Kids",
+    "ספורט": "Sports",
+    "מסורת וקהילה": "Religious",
+    "ערוצי אוכל": "Food",
+    "חדשות מהעולם": "News",
+    "מוזיקה": "Music",
+    "סדרות לצפייה ישירה": "Series",
+    "סרטים וסדרות": "Movies",
+    "רדיו ישראלי": "Radio",
+    "טבע ודוקו": "Documentary",
+    "כלכלה ועסקים": "News",
+    "קומדיה": "Entertainment",
+    "לייף סטייל ובידור": "Lifestyle",
+    "טיולים והרפתקאות": "Travel"
   }
 }
