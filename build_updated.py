@@ -19,7 +19,7 @@ ADDON_NAME = "ערוצים מעודכנים עידן"
 
 MANIFEST = {
     "id": "community.idan.updated.channels",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "name": ADDON_NAME,
     "description": "רשימת הערוצים המעודכנת של עידן, ממקור IsraelTV+ (ערוצים חינמיים ממקורות פתוחים בלבד). חלק מהערוצים מוגבלים לישראל.",
     "resources": ["catalog", "meta", "stream"],
@@ -99,14 +99,14 @@ def build(entries):
         raw = attrs.get("tvg-id", "").split("@")[0]
         m = VARIANT_RE.search(raw)
         base, variant = (raw[:m.start()], m.group(1)) if m else (raw, None)
-        canon = base or clean_name(attrs.get("tvg-name") or e["title"])
+        canon = base or clean_name(e["title"] or attrs.get("tvg-name", ""))
         cid = ID_PREFIX + slugify(canon)
         genres = [g.strip() for g in attrs.get("group-title", "").split(";") if g.strip()] or ["אחר"]
         ch = channels.get(cid)
         if ch is None:
             ch = channels[cid] = {
                 "id": cid,
-                "name": attrs.get("tvg-name") or clean_name(e["title"]),
+                "name": e["title"] or attrs.get("tvg-name", ""),
                 "logo": attrs.get("tvg-logo") or "",
                 "genres": (["רדיו"] + genres) if e["section"] == 1 else genres,
                 "section": e["section"],
